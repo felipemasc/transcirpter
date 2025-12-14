@@ -9,3 +9,18 @@ wheels/
 # Virtual environments
 .venv
 .env
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Lock files (opcional - você pode querer versionar isso)
+# uv.lock
+
+# Audio files (arquivos grandes)
+audios/*.mp3
+audios/*.wav
+audios/*.m4a
